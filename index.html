@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HRM Discovery — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; color: #1c1c1f; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #ececf1; background: #111114; } }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 19px; margin-top: 32px; }
+  .muted { color: #6c6c72; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<h1>HRM Discovery — Privacy Policy</h1>
+<p class="muted">Effective date: 3 December 2026 · Applies to the HRM Discovery Chrome extension, version 1.0.0 and later.</p>
+
+<p>HRM Discovery is a read-only browser extension for the company HRM web app at <b>dsv.hrmapp.org</b>. It helps employees see their organization and open the right HRM pages. This policy explains what data the extension handles and what it does with it.</p>
+
+<h2>What the extension reads</h2>
+<p>Using your existing HRM sign-in, the extension reads only data that your own HRM account is already allowed to see:</p>
+<ul>
+  <li>Organization data: groups, projects, positions, clients and domains, and which people belong to them, including colleagues’ names and profile photos.</li>
+  <li>Your own summaries: leave balance, work-log hours for the week, your meetings in the next seven days, devices assigned to you and CVs waiting for your review.</li>
+  <li>Who in the organization is off or remote today. Only the person, whether they are off or remote, and the part of the day are kept.</li>
+</ul>
+<p>If you are not signed in to HRM, the extension shows a button that opens the HRM website’s own sign-in page in a new tab. You sign in on HRM itself, never in the extension. The extension then detects that your HRM session works again and continues.</p>
+<p>The extension does not read salary, bank, government ID, medical or other sensitive HR fields. It never reads, stores or sends your password, cookies or session tokens: requests go to HRM using the browser’s normal sign-in.</p>
+
+<h2>How the data is used</h2>
+<p>The data is shown only to you, in the extension’s popup and Explorer pages, to support the extension’s single purpose: navigating your organization and HRM. The extension never changes anything in HRM.</p>
+
+<h2>Where the data goes</h2>
+<ul>
+  <li>The extension communicates <b>only</b> with dsv.hrmapp.org.</li>
+  <li>No data is sent to the developer or to any third party. There is no analytics, advertising, tracking or AI service.</li>
+  <li>Data is not sold, transferred or used for any purpose unrelated to the extension, including creditworthiness or lending.</li>
+</ul>
+
+<h2>Storage and retention</h2>
+<ul>
+  <li><b>Session cache</b> (<code>chrome.storage.session</code>): HRM data, so pages open instantly. It is kept for at most 12 hours. It is cleared when you sign out of HRM, when your HRM session expires, when you switch between live and demo data, and when you close the browser.</li>
+  <li><b>Preferences</b> (<code>chrome.storage.local</code> and page storage): theme, live/demo mode, tree layout options and, if you chose it yourself, which HRM user you are. No organization data is stored here.</li>
+  <li>Removing the extension deletes everything it stored.</li>
+</ul>
+
+<h2>Demo mode</h2>
+<p>The extension includes synthetic demo data. In demo mode it makes no network requests.</p>
+
+<h2>Your choices</h2>
+<p>You can clear the cache by signing out of HRM or closing the browser. You can remove all extension data by uninstalling the extension. Questions about the HR data itself, such as access or correction, are handled by your company’s HRM administrators.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the effective date above will be updated, and the new version will be published at this address before the change takes effect.</p>
+
+<h2>Contact</h2>
+<p>Questions or requests: open an issue at <a href="https://github.com/NhutTran98/hrm-discovery-privacy/issues">github.com/NhutTran98/hrm-discovery-privacy/issues</a>.</p>
+</body>
+</html>
